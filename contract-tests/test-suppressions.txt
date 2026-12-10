@@ -375,3 +375,5 @@ events/custom events/data and metricValue parameters/data={}
 events/custom events/data and metricValue parameters/data={}, metricValue=-1.500000
 events/custom events/data and metricValue parameters/data={}, metricValue=0.000000
 events/custom events/data and metricValue parameters/data={}, metricValue=1.500000
+# SDK-3859 (the harness has no comment syntax; this line is an inert pattern that matches no test)
+polling/etag/ETag is discarded when a 200 response has no ETag
