@@ -1,6 +1,6 @@
 # LaunchDarkly Lua server-side SDK HAProxy example
 
-We've built a minimal dockerized example of using the Lua SDK with [HAProxy](https://www.haproxy.org/). For more comprehensive instructions, you can visit the [Using the Lua SDK with HAProxy guide](https://docs.launchdarkly.com/guides/sdk/haproxy) or the [Lua reference guide](https://docs.launchdarkly.com/sdk/server-side/lua).
+We've built a minimal dockerized example of using the Lua SDK with [HAProxy](https://www.haproxy.org/). For more comprehensive instructions, you can visit the [Using the Lua SDK with HAProxy guide](https://launchdarkly.com/docs/guides/sdk/haproxy?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=lua_server_sdk&utm_content=lua_server_sdk_readme) or the [Lua reference guide](https://launchdarkly.com/docs/sdk/server-side/lua?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=lua_server_sdk&utm_content=lua_server_sdk_readme).
 
 ## Build instructions
 
